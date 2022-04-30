@@ -5,7 +5,7 @@
 ### 界面识别
 + [设置界面](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2)
 + [源种子页面](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%BA%90%E7%A7%8D%E5%AD%90%E9%A1%B5%E9%9D%A2)
-+ 发布页面
++ [发布页面](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%8F%91%E5%B8%83%E9%A1%B5%E9%9D%A2)
 
 ### NP转载
 + TTG
