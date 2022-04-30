@@ -3,7 +3,7 @@
 + [greasy安装更新脚本](https://github.com/tomorrow505/auto_feed_js/wiki/greasy%E5%AE%89%E8%A3%85%E6%9B%B4%E6%96%B0%E8%84%9A%E6%9C%AC)
 
 ### 界面识别
-+ 设置界面
++ [设置界面](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2)
 + 源种子页面
 + 发布页面
 
