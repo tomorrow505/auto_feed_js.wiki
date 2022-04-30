@@ -1,5 +1,5 @@
 ### 安装介绍
-+ 安装油猴
++ [安装油猴](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%AE%89%E8%A3%85%E6%B2%B9%E7%8C%B4)
 + greasy安装更新脚本
 
 ### 界面识别
