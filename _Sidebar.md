@@ -20,8 +20,8 @@
 ### GZ转载
 + [PTP](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(1)#ptp)
 + [SC](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(1)#sc)
-+ ANT
-+ NBL
++ [ANT](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(2)#ant)
++ [NBL](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(2)#nbl)
 
 ### AVZ系列
 + AVZ
