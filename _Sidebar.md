@@ -10,12 +10,12 @@
 ### NP转载
 + [TTG](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#ttg)
 + [MTeam](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#mteam)
-+ [cmct](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#mteam)
++ [cmct](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#cmct)
 
 ### Unit3d转载
-+ hdpost
-+ BHD
-+ BLU
++ [hdpost](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#hdpost)
++ [BHD](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#bhd)
++ [BLU](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#blu)
 
 ### GZ转载
 + PTP
