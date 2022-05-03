@@ -8,9 +8,9 @@
 + [发布页面](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%8F%91%E5%B8%83%E9%A1%B5%E9%9D%A2)
 
 ### NP转载
-+ TTG
-+ MTeam
-+ cmct
++ [TTG](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#ttg)
++ [MTeam](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#mteam)
++ [cmct](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#mteam)
 
 ### Unit3d转载
 + hdpost
