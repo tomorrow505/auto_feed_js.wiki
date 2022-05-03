@@ -35,6 +35,7 @@
 + hdb
 
 ### 辅助功能
++ 中文显示
 + 截图转存
 + Ptgen
 + 简化MediaInfo
