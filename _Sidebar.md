@@ -33,3 +33,10 @@
 + tik
 + xthor
 + hdb
+
+### 辅助功能
++ 截图转存
++ Ptgen
++ 简化MediaInfo
++ 禁转提示
++ 快速搜索
