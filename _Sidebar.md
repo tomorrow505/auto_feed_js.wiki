@@ -24,9 +24,9 @@
 + [NBL](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(2)#nbl)
 
 ### AVZ系列
-+ AVZ
-+ PHD
-+ CNZ
++ [AVZ](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
++ [PHD](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
++ [CNZ](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
 
 ### 其他站点
 + kg
