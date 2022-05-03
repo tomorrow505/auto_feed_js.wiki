@@ -9,6 +9,6 @@
 + [转载功能](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%8A%9F%E8%83%BD)
 
 ### 其他辅助功能
-+ 中文显示
++ [中文显示](https://github.com/tomorrow505/auto_feed_js/wiki/%E4%B8%AD%E6%96%87%E6%98%BE%E7%A4%BA)
 + 图片转存
 + 其他
