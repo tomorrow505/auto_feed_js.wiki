@@ -35,7 +35,7 @@
 + hdb
 
 ### 辅助功能
-+ 中文显示
++ [中文显示](https://github.com/tomorrow505/auto_feed_js/wiki/%E4%B8%AD%E6%96%87%E6%98%BE%E7%A4%BA)
 + 截图转存
 + Ptgen
 + 简化MediaInfo
