@@ -31,8 +31,6 @@
 
 ### 其他站点
 + [kg发布](https://github.com/tomorrow505/auto_feed_js/wiki/KG%E5%8F%91%E5%B8%83)
-+ tik
-+ hdb
 
 ### 辅助功能
 + [中文显示](https://github.com/tomorrow505/auto_feed_js/wiki/%E4%B8%AD%E6%96%87%E6%98%BE%E7%A4%BA)
@@ -41,3 +39,8 @@
 + [简化MediaInfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%AE%80%E5%8C%96MediaInfo)
 + [禁转提示](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%A6%81%E8%BD%AC%E6%8F%90%E7%A4%BA)
 + [查重及快搜](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9F%A5%E9%87%8D%E5%8F%8A%E5%BF%AB%E6%90%9C)
+
+### 洗种工具
++ 洗种
++ mediainfo
++ 截图
