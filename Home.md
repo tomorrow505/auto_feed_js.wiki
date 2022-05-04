@@ -12,18 +12,19 @@
 + 支持自定义站点显示顺序
 + ……………………
 
+### 教程大纲
 
-### 使用前的准备
+#### 1 使用前的准备
 + [安装油猴](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%AE%89%E8%A3%85%E6%B2%B9%E7%8C%B4)
 + [greasy安装更新脚本](https://github.com/tomorrow505/auto_feed_js/wiki/greasy%E5%AE%89%E8%A3%85%E6%9B%B4%E6%96%B0%E8%84%9A%E6%9C%AC)
 + [支持的站点](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E7%AB%99%E7%82%B9)
 
-### 基础页面识别
+#### 2 基础页面识别
 + [设置界面](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2)
 + [源种子页面](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%BA%90%E7%A7%8D%E5%AD%90%E9%A1%B5%E9%9D%A2)
 + [转载功能](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%8A%9F%E8%83%BD)
 
-### 其他辅助功能
+#### 3 其他辅助功能
 + [中文显示](https://github.com/tomorrow505/auto_feed_js/wiki/%E4%B8%AD%E6%96%87%E6%98%BE%E7%A4%BA)
 + [截图转存](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%9B%BE%E7%89%87%E8%BD%AC%E5%AD%98)
 + [Ptgen](https://github.com/tomorrow505/auto_feed_js/wiki/Ptgen%E5%8A%9F%E8%83%BD)
@@ -31,7 +32,7 @@
 + [禁转提示](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%A6%81%E8%BD%AC%E6%8F%90%E7%A4%BA)
 + [查重及快搜](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9F%A5%E9%87%8D%E5%8F%8A%E5%BF%AB%E6%90%9C)
 
-### 洗种工具介绍
+#### 4 洗种工具介绍
 + [配置介绍](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E6%B4%97%E7%A7%8D%E9%85%8D%E7%BD%AE)
 + [mediainfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#mediainfo)
 + [截图上传](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E8%8E%B7%E5%8F%96%E6%88%AA%E5%9B%BE)
