@@ -19,6 +19,7 @@
 + [安装油猴](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%AE%89%E8%A3%85%E6%B2%B9%E7%8C%B4)
 + [greasy安装更新脚本](https://github.com/tomorrow505/auto_feed_js/wiki/greasy%E5%AE%89%E8%A3%85%E6%9B%B4%E6%96%B0%E8%84%9A%E6%9C%AC)
 + [支持的站点](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E7%AB%99%E7%82%B9)
++ [更新日志](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 
 #### 2 基础页面识别
 + [设置界面](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%9D%A2)
