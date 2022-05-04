@@ -43,4 +43,4 @@
 ### 洗种工具
 + [配置介绍](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E6%B4%97%E7%A7%8D%E9%85%8D%E7%BD%AE)
 + [mediainfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#mediainfo)
-+ [截图](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E8%8E%B7%E5%8F%96%E6%88%AA%E5%9B%BE)
++ [截图上传](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E8%8E%B7%E5%8F%96%E6%88%AA%E5%9B%BE)
