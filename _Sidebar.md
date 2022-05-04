@@ -30,7 +30,7 @@
 + [CNZ](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
 
 ### 其他站点
-+ kg
++ [kg发布](https://github.com/tomorrow505/auto_feed_js/wiki/KG%E5%8F%91%E5%B8%83)
 + tik
 + hdb
 
