@@ -40,4 +40,4 @@
 + [Ptgen](https://github.com/tomorrow505/auto_feed_js/wiki/Ptgen%E5%8A%9F%E8%83%BD)
 + [简化MediaInfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%AE%80%E5%8C%96MediaInfo)
 + [禁转提示](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%A6%81%E8%BD%AC%E6%8F%90%E7%A4%BA)
-+ 快速搜索
++ [查重及快搜](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9F%A5%E9%87%8D%E5%8F%8A%E5%BF%AB%E6%90%9C)
