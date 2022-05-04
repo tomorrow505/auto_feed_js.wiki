@@ -37,3 +37,9 @@
 + [配置介绍](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E6%B4%97%E7%A7%8D%E9%85%8D%E7%BD%AE)
 + [mediainfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#mediainfo)
 + [截图上传](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E8%8E%B7%E5%8F%96%E6%88%AA%E5%9B%BE)
+
+### 结语
+----
+脚本不能代替人，只是用来提升用户发布的效率，所以发布过程中仍旧需要小心，事后也需要进行检查。
+脚本不能代替人，只是用来提升用户发布的效率，所以发布过程中仍旧需要小心，事后也需要进行检查。
+脚本不能代替人，只是用来提升用户发布的效率，所以发布过程中仍旧需要小心，事后也需要进行检查。
