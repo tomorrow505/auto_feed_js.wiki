@@ -60,3 +60,4 @@ An English dub alongside an original, non-English audio track is allowed only if
 在使用IPFS的时候，建议一次将封面和截图全部上传，总大小不要超过30MB。PNG会被转换成WebP。
 此外如果是MoM，请选择对应的分类。如果本片是MoM的话，已经存在于站内的本作品有可能会被标注出MoM，就不用再去自行寻找。表现为影片左侧图标上有MOM或者OLD MOM字样。
 
+如果是DVD或者是bluray原盘，请参照以往的发布种子来，最重要的就是：label和extras，即发行商和花絮内容。
