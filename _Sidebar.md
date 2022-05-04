@@ -39,5 +39,5 @@
 + [截图转存](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%9B%BE%E7%89%87%E8%BD%AC%E5%AD%98)
 + [Ptgen](https://github.com/tomorrow505/auto_feed_js/wiki/Ptgen%E5%8A%9F%E8%83%BD)
 + [简化MediaInfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%AE%80%E5%8C%96MediaInfo)
-+ 禁转提示
++ [禁转提示](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%A6%81%E8%BD%AC%E6%8F%90%E7%A4%BA)
 + 快速搜索
