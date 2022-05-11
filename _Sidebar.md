@@ -11,28 +11,28 @@
 + [发布页面](https://github.com/tomorrow505/auto_feed_js/wiki/%E5%8F%91%E5%B8%83%E9%A1%B5%E9%9D%A2)
 
 ### NP转载
-+ [TTG](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#ttg)
-+ [MTeam](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#mteam)
-+ [cmct](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#cmct)
++ [转至TTG](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#ttg)
++ [转至MTeam](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#mteam)
++ [转至cmct](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E5%88%B0NP#cmct)
 
 ### Unit3d转载
-+ [hdpost](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#hdpost)
-+ [BHD](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#bhd)
-+ [BLU](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#blu)
++ [转至hdpost](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#hdpost)
++ [转至BHD](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#bhd)
++ [转至BLU](https://github.com/tomorrow505/auto_feed_js/wiki/Unit3d%E8%BD%AC%E8%BD%BD#blu)
 
 ### GZ转载
-+ [PTP](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(1)#ptp)
-+ [SC](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(1)#sc)
-+ [ANT](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(2)#ant)
-+ [NBL](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(2)#nbl)
++ [转至PTP](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(1)#ptp)
++ [转至SC](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(1)#sc)
++ [转至ANT](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(2)#ant)
++ [转至NBL](https://github.com/tomorrow505/auto_feed_js/wiki/GZ%E8%BD%AC%E8%BD%BD(2)#nbl)
 
 ### AVZ系列
-+ [AVZ](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
-+ [PHD](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
-+ [CNZ](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
++ [转至AVZ](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
++ [转至PHD](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
++ [转至CNZ](https://github.com/tomorrow505/auto_feed_js/wiki/AVZ%E7%B3%BB%E5%88%97)
 
 ### 其他站点
-+ [kg发布](https://github.com/tomorrow505/auto_feed_js/wiki/KG%E5%8F%91%E5%B8%83)
++ [转至kg](https://github.com/tomorrow505/auto_feed_js/wiki/KG%E5%8F%91%E5%B8%83)
 
 ### 辅助功能
 + [中文显示](https://github.com/tomorrow505/auto_feed_js/wiki/%E4%B8%AD%E6%96%87%E6%98%BE%E7%A4%BA)
@@ -40,7 +40,7 @@
 + [Ptgen](https://github.com/tomorrow505/auto_feed_js/wiki/Ptgen%E5%8A%9F%E8%83%BD)
 + [简化MediaInfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%AE%80%E5%8C%96MediaInfo)
 + [禁转提示](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%A6%81%E8%BD%AC%E6%8F%90%E7%A4%BA)
-+ [查重及快搜](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9F%A5%E9%87%8D%E5%8F%8A%E5%BF%AB%E6%90%9C)
++ [查重快搜](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9F%A5%E9%87%8D%E5%8F%8A%E5%BF%AB%E6%90%9C)
 
 ### 洗种工具
 + [配置介绍](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E6%B4%97%E7%A7%8D%E9%85%8D%E7%BD%AE)
