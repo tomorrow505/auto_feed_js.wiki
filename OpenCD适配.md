@@ -57,6 +57,8 @@ RISING(Complete Mix)
 
 如果有简介单纯的没有tracklist：可以直接从文件列表获取，这也是极少数情况吧。
 ![image](https://user-images.githubusercontent.com/32202634/169242260-3a8fc2f4-2436-44e3-b645-115fe96111d8.png)
+![image](https://user-images.githubusercontent.com/32202634/169244391-8c3ce32d-72e4-4e76-8818-3845baac2ce0.png)
+
 
 ### 目前支持转出的站点
 + RED
