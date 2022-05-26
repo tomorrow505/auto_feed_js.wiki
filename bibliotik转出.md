@@ -17,3 +17,6 @@
 ![image](https://user-images.githubusercontent.com/32202634/170444230-35b6e804-25af-48bc-998b-fcd2d5cee322.png)
 
 其中海报可能由于豆瓣的原因不显示，可以使用脚本图片转存功能先转到其他图床即可。
+
+![image](https://user-images.githubusercontent.com/32202634/170444652-51d42018-0963-4914-a324-2e299c4e1006.png)
+
