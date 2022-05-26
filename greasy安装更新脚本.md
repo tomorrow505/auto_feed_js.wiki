@@ -1,4 +1,4 @@
-该脚本托管在greasyfork上，只能通过[链接](https://greasyfork.org/zh-CN/scripts/424132-auto-feed)进行安装：
+该脚本托管在greasyfork上，只能通过[链接](https://greasyfork.org/zh-CN/scripts/424132-auto-feed)进行安装：https://greasyfork.org/zh-CN/scripts/424132-auto-feed
 
 ![112b3372f9692f0aae.png](https://www.z4a.net/images/2022/04/30/112b3372f9692f0aae.png)
 
