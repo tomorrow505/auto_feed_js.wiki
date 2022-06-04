@@ -35,6 +35,7 @@
 + [转至kg(小众)](https://github.com/tomorrow505/auto_feed_js/wiki/KG%E5%8F%91%E5%B8%83)
 + [转至皇后(music)](https://github.com/tomorrow505/auto_feed_js/wiki/OpenCD%E9%80%82%E9%85%8D)
 + [bib转出(电子书)](https://github.com/tomorrow505/auto_feed_js/wiki/bibliotik%E8%BD%AC%E5%87%BA)
++ [转至海豹(GZ)](https://github.com/tomorrow505/auto_feed_js/wiki/%E8%BD%AC%E8%BD%BD%E8%87%B3%E6%B5%B7%E8%B1%B9)
 
 ### 辅助功能
 + [中文显示](https://github.com/tomorrow505/auto_feed_js/wiki/%E4%B8%AD%E6%96%87%E6%98%BE%E7%A4%BA)
