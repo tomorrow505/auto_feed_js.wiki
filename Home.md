@@ -37,7 +37,7 @@
 + [禁转提示](https://github.com/tomorrow505/auto_feed_js/wiki/%E7%A6%81%E8%BD%AC%E6%8F%90%E7%A4%BA)
 + [查重及快搜](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9F%A5%E9%87%8D%E5%8F%8A%E5%BF%AB%E6%90%9C)
 
-#### 4 其他工具洗种工具介绍
+#### 4 其他工具-洗种工具介绍
 + [配置介绍](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E6%B4%97%E7%A7%8D%E9%85%8D%E7%BD%AE)
 + [mediainfo](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#mediainfo)
 + [截图上传](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E8%8E%B7%E5%8F%96%E6%88%AA%E5%9B%BE)
