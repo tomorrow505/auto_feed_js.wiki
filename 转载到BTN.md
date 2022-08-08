@@ -1,10 +1,6 @@
 BTN，世界剧集第一站，丰富度不言而喻，ratioless的一个站点。保种可获得大量积分，但是本地上传不太好获取。可能发布会是一个比较好的途径，尤其是还能够快速赚取snatch升级。
 
-首先，这部分代码还没有集成公开，所以需要每次在脚本更新后添加依赖：将以下语句放到userscript自定义内容里。
-
-`// @resource     uploadbtn https://gitee.com/tomorrow505/auto-feed-helper/raw/master/upload_btn.js`
-
-然后进入设置页面就可以勾选BTN进行转载了。BTN剧集以TVDB为数据库，所以要么源网站有TVDBID，要么自己能够访问获取最好。但是一般0day命名也是跟TVDB命名重合的，所以能够自动填充很多内容。
+BTN剧集以TVDB为数据库，所以要么源网站有TVDBID，要么自己能够访问获取最好。但是一般0day命名也是跟TVDB命名重合的，所以能够自动填充很多内容。
 
 下面简单举几个内外站转载的例子。
 
