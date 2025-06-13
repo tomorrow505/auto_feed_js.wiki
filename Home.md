@@ -10,6 +10,7 @@
 + 英化支持部分小语种外站，主要wiki和rules.
 + 发布省略种子下载上传步骤，[自动清洗种子](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B8%85%E6%B4%97%E7%A7%8D%E5%AD%90-%E8%87%AA%E5%8A%A8%E4%B8%8B%E8%BD%BD%E5%8F%91%E5%B8%83%E7%9A%84%E7%A7%8D%E5%AD%90)
 + 支持一键签到适配站点
++ 支持qb远程推送下载或辅种
 + 集成其他一些小功能……
 
 ### 📖教程大纲
@@ -37,6 +38,7 @@
 + [查重及快搜](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%9F%A5%E9%87%8D%E5%8F%8A%E5%BF%AB%E6%90%9C)
 + [一键签到](https://github.com/tomorrow505/auto_feed_js/wiki/%E4%B8%80%E9%94%AE%E7%AD%BE%E5%88%B0)
 + [视频处理](https://github.com/tomorrow505/auto_feed_js/wiki/js%E5%AE%9E%E7%8E%B0mediainfo-%E6%88%AA%E5%9B%BE)
++ [qb推送](https://github.com/tomorrow505/auto_feed_js/wiki/qb%E6%8E%A8%E9%80%81)
 
 #### 4 其他工具-洗种工具介绍
 + [配置介绍](https://github.com/tomorrow505/auto_feed_js/wiki/%E6%B4%97%E7%A7%8D%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D#%E6%B4%97%E7%A7%8D%E9%85%8D%E7%BD%AE)
